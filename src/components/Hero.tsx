@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import { Search, Sparkles, Terminal, ArrowRight } from "lucide-react";
+import heroImg from "../../logo123/123.png";
+
 
 interface HeroProps {
   searchQuery: string;
@@ -112,7 +114,7 @@ export default function Hero({
               
               <div className="relative h-full w-full bg-black rounded-[14px] overflow-hidden flex items-center justify-center">
                 <img
-                  src="/src/assets/images/chatbot_hero_illustration_1781102758833.png"
+                  src={heroImg}
                   alt="Aesthetic AI Chatbot Assistant Platform Illustration"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover rounded-[12px] group-hover:scale-105 transition-transform duration-700 ease-out"
